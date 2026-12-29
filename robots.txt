@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /privacidad.html
+
+Sitemap: https://studyflow-es.vercel.app/sitemap.xml
